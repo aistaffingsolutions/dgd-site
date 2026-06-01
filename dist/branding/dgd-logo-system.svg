@@ -2,7 +2,7 @@
   <style>
     .d-letters { fill: var(--d-color, #FFFFFF); }
     .g-letter  { fill: var(--g-color, #2563EB); }
-    .shield    { fill: none; stroke: var(--g-color, #2563EB); stroke-width: 18; }
+    .shield    { fill: none; stroke: var(--g-color, #2563EB); stroke-width: 36; }
   </style>
 
   <!-- Shield — stroke only, no fill -->
@@ -17,8 +17,9 @@
         font-weight="700">d</text>
 
   <!-- G -->
-  <text x="195" y="340"
+  <text x="256" y="335"
         class="g-letter"
+        text-anchor="middle"
         font-family="Arial, Helvetica, sans-serif"
         font-size="180"
         font-weight="700">g</text>
