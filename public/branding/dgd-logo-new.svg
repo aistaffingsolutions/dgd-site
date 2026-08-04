@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" role="img" aria-label="Doing Good Digitally">
+  <defs>
+    <radialGradient id="flameGlow" cx="38%" cy="32%" r="50%">
+      <stop offset="0%" stop-color="#F5F0E8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#F5F0E8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Flame icon — 44px tall, centred vertically in 72px height -->
+  <!-- Outer flame — forest green -->
+  <path d="M26 8
+    C 33 14 41 23 39 34
+    C 37 43 32 52 26 53
+    C 20 52 15 43 13 34
+    C 11 23 19 14 26 8Z"
+    fill="#2C5F2E"/>
+
+  <!-- Inner flame — deep gold -->
+  <path d="M26 20
+    C 30 26 32 32 30.5 38
+    C 29.5 43 28 47 26 48
+    C 24 47 22.5 43 21.5 38
+    C 20 32 22 26 26 20Z"
+    fill="#8B6914" opacity="0.82"/>
+
+  <!-- Luminous overlay -->
+  <path d="M26 8
+    C 33 14 41 23 39 34
+    C 37 43 32 52 26 53
+    C 20 52 15 43 13 34
+    C 11 23 19 14 26 8Z"
+    fill="url(#flameGlow)"/>
+
+  <!-- Wordmark — Doing Good Digitally -->
+  <text
+    x="58"
+    y="30"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="15"
+    font-weight="400"
+    fill="#2C5F2E"
+    letter-spacing="0.5">Doing Good Digitally</text>
+
+  <!-- Tagline -->
+  <text
+    x="58"
+    y="48"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="10"
+    font-weight="400"
+    fill="#8B6914"
+    letter-spacing="2.5">dgd.ie</text>
+</svg>

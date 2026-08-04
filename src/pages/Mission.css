@@ -1,0 +1,171 @@
+/* ── Mission Hero ─────────────────────────────────────────── */
+.mission-hero {
+  min-height: 66vh;
+  display: flex;
+  align-items: center;
+  padding: 170px 0 120px;
+}
+.mission-hero__inner {
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.mission-hero__headline {
+  font-size: clamp(2.2rem, 4.6vw, 3.7rem);
+  color: var(--on-ink);
+  line-height: 1.12;
+}
+
+/* ── Mission Body ─────────────────────────────────────────── */
+.mission-body {
+  padding: 96px 0 84px;
+  background: var(--cream-2);
+}
+.mission-body__inner {
+  max-width: 740px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.mission-body__inner p {
+  font-size: 1.14rem;
+  line-height: 1.82;
+  color: #3a463d;
+}
+.mission-body__inner p:first-child::first-letter {
+  font-family: 'DM Serif Display', serif;
+  font-size: 3.6rem;
+  float: left;
+  line-height: 0.82;
+  padding: 6px 12px 0 0;
+  color: var(--green);
+}
+
+/* ── Scripture Quote ──────────────────────────────────────── */
+.mission-scripture {
+  padding: 100px 0;
+  background:
+    radial-gradient(120% 100% at 50% 0%, #1a3226 0%, var(--ink-2) 55%, var(--ink) 100%);
+  color: var(--on-ink);
+}
+.mission-scripture .wc-blob { opacity: 0.1; }
+.mission-scripture__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+}
+.scripture-quote {
+  text-align: center;
+  max-width: 760px;
+  border: none;
+  padding: 0;
+  position: relative;
+}
+.scripture-mark {
+  display: block;
+  font-family: 'DM Serif Display', serif;
+  font-size: 5rem;
+  line-height: 0.5;
+  color: var(--gold-lum);
+  opacity: 0.55;
+  margin-bottom: 18px;
+}
+.scripture-text {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic;
+  font-size: clamp(1.5rem, 3.2vw, 2.4rem);
+  color: var(--on-ink);
+  line-height: 1.42;
+  margin-bottom: 22px;
+}
+.scripture-ref {
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-halo);
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ── Why Eli ──────────────────────────────────────────────── */
+.why-eli {
+  padding: 96px 0;
+  background: var(--cream-2);
+}
+.why-eli__inner {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 64px;
+  align-items: start;
+}
+.why-eli__heading {
+  position: sticky;
+  top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.why-eli__heading h2 {
+  font-size: clamp(2rem, 3.4vw, 2.9rem);
+  color: var(--text);
+}
+.why-eli__body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.why-eli__body p {
+  font-size: 1.08rem;
+  line-height: 1.82;
+  color: #3a463d;
+}
+
+/* ── Mission Contact ──────────────────────────────────────── */
+.mission-contact {
+  padding: 92px 0;
+  background: linear-gradient(120deg, var(--green) 0%, var(--green-deep) 100%);
+  position: relative;
+}
+.mission-contact::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(60% 80% at 50% 0%, rgba(234, 217, 166, 0.14), transparent 70%);
+  pointer-events: none;
+}
+.mission-contact__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 26px;
+}
+.mission-contact__heading {
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  color: #fff;
+  max-width: 620px;
+}
+.mission-contact .btn-primary {
+  background: linear-gradient(180deg, var(--gold-lum), var(--gold));
+  color: #2A1F05;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.24), inset 0 1px 0 rgba(255,255,255,0.3);
+}
+.mission-contact__note {
+  color: rgba(243, 239, 228, 0.82);
+  font-size: 0.96rem;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .why-eli__inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .why-eli__heading { position: static; }
+  .mission-hero { padding: 140px 0 90px; }
+  .mission-body, .why-eli, .mission-scripture, .mission-contact { padding: 68px 0; }
+}

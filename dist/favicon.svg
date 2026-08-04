@@ -1,5 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <polygon points="32,3 59,17 59,47 32,61 5,47 5,17" fill="#2174B1"/>
-  <polygon points="32,9 54,21 54,43 32,55 10,43 10,21" fill="#04091A"/>
-  <text x="32" y="39" text-anchor="middle" font-family="Arial Black, system-ui, sans-serif" font-weight="900" font-size="18" fill="#E8EFFF" letter-spacing="1">dgd</text>
+  <defs>
+    <radialGradient id="highlight" cx="38%" cy="32%" r="50%">
+      <stop offset="0%" stop-color="#F5F0E8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#F5F0E8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer flame — forest green -->
+  <path d="M32 4
+    C 39 10 49 20 47 32
+    C 45 43 39 53 32 55
+    C 25 53 19 43 17 32
+    C 15 20 25 10 32 4Z"
+    fill="#2C5F2E"/>
+
+  <!-- Inner flame — deep gold -->
+  <path d="M32 18
+    C 37 24 39 31 37 38
+    C 36 44 34 49 32 50
+    C 30 49 28 44 27 38
+    C 25 31 27 24 32 18Z"
+    fill="#8B6914" opacity="0.82"/>
+
+  <!-- Luminous highlight -->
+  <path d="M32 4
+    C 39 10 49 20 47 32
+    C 45 43 39 53 32 55
+    C 25 53 19 43 17 32
+    C 15 20 25 10 32 4Z"
+    fill="url(#highlight)"/>
 </svg>
