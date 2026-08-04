@@ -26,24 +26,88 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Doing Good Digitally",
-      "url": "https://dgd.ie",
-      "logo": "https://dgd.ie/og-image.png",
-      "image": "https://dgd.ie/og-image.png",
-      "description": "Doing Good Digitally builds AI spiritual companions for Catholic parishes in Ireland. Eli is a Scripture-based companion available 24/7 on your parish website.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Adare",
-        "addressRegion": "Limerick",
-        "addressCountry": "IE"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+353874099266",
-        "contactType": "customer service",
-        "availableLanguage": "en"
-      }
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://dgd.ie/#organization",
+          "name": "Doing Good Digitally",
+          "url": "https://dgd.ie",
+          "logo": "https://dgd.ie/og-image.png",
+          "image": "https://dgd.ie/og-image.png",
+          "description": "Doing Good Digitally builds AI spiritual companions for Catholic parishes in Ireland. Eli is a Scripture-based companion available 24/7 on your parish website.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Adare",
+            "addressRegion": "Limerick",
+            "addressCountry": "IE"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+353874099266",
+            "contactType": "customer service",
+            "availableLanguage": "en"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://dgd.ie/#website",
+          "url": "https://dgd.ie",
+          "name": "Doing Good Digitally",
+          "inLanguage": "en-IE",
+          "publisher": { "@id": "https://dgd.ie/#organization" }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://dgd.ie/#eli-service",
+          "name": "Eli — AI Spiritual Companion for Parish Websites",
+          "serviceType": "AI spiritual companion for parish websites",
+          "description": "Eli is a Scripture-based AI spiritual companion installed on a parish website — available 24/7, completely private, with crisis support built in. Includes setup, installation, a personalised QR code poster, and ongoing management and support.",
+          "provider": { "@id": "https://dgd.ie/#organization" },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Ireland"
+          },
+          "audience": {
+            "@type": "Audience",
+            "audienceType": "Catholic parishes and dioceses"
+          },
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Single Parish",
+              "url": "https://dgd.ie/eli",
+              "priceCurrency": "EUR",
+              "price": "40",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "priceCurrency": "EUR",
+                "price": "40",
+                "unitText": "WEEK"
+              },
+              "availability": "https://schema.org/InStock"
+            },
+            {
+              "@type": "Offer",
+              "name": "Bundle — 6 or More Parishes",
+              "url": "https://dgd.ie/eli",
+              "priceCurrency": "EUR",
+              "price": "35",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "priceCurrency": "EUR",
+                "price": "35",
+                "unitText": "WEEK",
+                "referenceQuantity": {
+                  "@type": "QuantitativeValue",
+                  "value": "1",
+                  "unitText": "parish"
+                }
+              },
+              "availability": "https://schema.org/InStock"
+            }
+          ]
+        }
+      ]
     }
     </script>
     <script type="module" crossorigin src="/assets/index-DxKR5__K.js"></script>
