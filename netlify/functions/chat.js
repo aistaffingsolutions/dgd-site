@@ -656,8 +656,12 @@ export const handler = async (event) => {
         "content-type": "application/json",
       },
       body: JSON.stringify({
-        model: "claude-sonnet-5",
-        max_tokens: 600,
+        model: "claude-sonnet-5-6",
+        // Sonnet 5.6 always thinks first and that counts towards this limit,
+        // so it is well above the few hundred tokens a reply needs.
+        max_tokens: 4600,
+        thinking: { type: "adaptive" },
+        output_config: { effort: "medium" },
         system: SYSTEM_PROMPT,
         messages,
       }),
@@ -672,8 +676,7 @@ export const handler = async (event) => {
     }
 
     const data = await response.json();
-    // claude-sonnet-5 may emit a thinking block before the text block on
-    // sensitive messages — find the text block instead of assuming position 0.
+    // Sonnet 5.6 can send a thinking block before the text block — find the text block instead of assuming position 0.
     let text = data?.content?.find?.((b) => b.type === "text")?.text ?? "";
 
     // Crisis backstop: if the visitor's last message looks like a crisis and
